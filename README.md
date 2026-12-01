@@ -1,4 +1,4 @@
-# 🌐 hey, i'm boredflush
+#  hey, i'm boredflush
 
 <p align="center">
 
@@ -20,7 +20,7 @@
 </p>
 
 ---
-## 🔗 connect with me
+##  connect with me
 
 <p align="center">
   <a href="https://portifolio8.netlify.app/">
@@ -40,7 +40,7 @@
 
 ---
 
-## 💙 about me
+##  about me
 
 -  Systems Analysis and Development student
 -  Beginner developer
@@ -52,7 +52,7 @@
 
 ---
 
-## 🔵 currently learning
+##  currently learning
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-0000FF?style=for-the-badge&logo=linux&logoColor=white" />
@@ -65,7 +65,7 @@
 </p>
 
 ---
-## 📘 github stats
+##  github stats
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=boredflush&theme=transparent&title_color=0000FF&text_color=0033CC&icon_color=0000FF&border_color=0000FF&bg_color=E8F0FF" />
